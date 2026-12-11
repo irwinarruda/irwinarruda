@@ -32,6 +32,22 @@ Much of my work now is making coding agents reliable inside a team. The guardrai
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="190" align="center">
+      <img src="brand/code-review-eval/logo-dark.svg#gh-dark-mode-only" alt="Code review eval" width="165">
+      <img src="brand/code-review-eval/logo-light.svg#gh-light-mode-only" alt="Code review eval" width="165">
+    </td>
+    <td>
+      <strong>How much of an AI code review is real?</strong>
+      <br>
+      <a href="https://github.com/irwinarruda/code-review-eval">code-review-eval</a> is the benchmark I built to find out. Models review a real pull request, frozen before anyone reviewed it, and a council of judge models checks every issue they raise. The leaderboard shows how many reported issues are real and how many real issues each model finds.
+      <br><br>
+      <a href="https://code-review-eval.irwinarruda.com">code-review-eval.irwinarruda.com</a>
+    </td>
+  </tr>
+</table>
+
 ## Writing
 
 - [An essay on frontend architecture](https://www.irwinarruda.com/en/post/essay-frontend-architecture): a journey through software architecture literature, in search of a model for declarative frontend frameworks.
